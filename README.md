@@ -1,5 +1,7 @@
 # Go를 위한 BDD·ZDD 패키지
 
+[English](README.en.md)
+
 커누스가 『The Art of Computer Programming』 7.1.4절을 준비하며 쓴 두 습작
 [**BDD14**](https://www-cs-faculty.stanford.edu/~knuth/programs/bdd14.w)와
 [**BDD15**](https://www-cs-faculty.stanford.edu/~knuth/programs/bdd15.w)를
