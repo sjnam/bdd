@@ -1,7 +1,5 @@
 # BDD and ZDD Packages for Go
 
-[한국어](README.ko.md)
-
 A Go translation of Knuth's
 [BDD14](https://www-cs-faculty.stanford.edu/~knuth/programs/bdd14.w) and
 [BDD15](https://www-cs-faculty.stanford.edu/~knuth/programs/bdd15.w). It handles
